@@ -218,7 +218,7 @@ const ALBUMS = {
         artist: 'منبع',
         cover: 'public/img',
         description: 'توضیح',
-        playerPage: 'player-2.html',
+        playerPage: 'player/player-2.html',
         tracks: [
             { id: 1, title: 'قطعه اول' },
             { id: 2, title: 'قطعه دوم' }
