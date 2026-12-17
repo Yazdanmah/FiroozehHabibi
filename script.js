@@ -214,15 +214,14 @@ const ALBUMS = {
         ]
     },
     2: {
-        title: 'رؤیاهای شهری',
-        artist: 'خواننده: سارا احمدی',
+        title: 'عنوان',
+        artist: 'منبع',
         cover: 'public/img',
-        description: 'روایتی صوتی از شب‌های شهر و رؤیاهایی که در آن جریان دارند.',
+        description: 'توضیح',
         playerPage: 'player-2.html',
         tracks: [
             { id: 1, title: 'قطعه اول' },
-            { id: 2, title: 'قطعه دوم' },
-            { id: 3, title: 'قطعه سوم' }
+            { id: 2, title: 'قطعه دوم' }
         ]
     },
     3: {
