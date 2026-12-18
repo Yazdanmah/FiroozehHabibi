@@ -217,7 +217,7 @@ const ALBUMS = {
         title: 'مرغ سحر',
         artist: 'محمدرضا شجریان',
         cover: 'public/img',
-        description: 'اشعاری از ملک الشعرای بهار',
+        description: 'شعری از ملک الشعرای بهار',
         playerPage: 'player/MorgheSahar.html',
         tracks: [
             { id: 1, title: 'قطعه اول' },
