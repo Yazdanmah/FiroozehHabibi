@@ -217,61 +217,13 @@ const ALBUMS = {
         title: 'مرغ سحر',
         artist: 'محمدرضا شجریان',
         cover: 'public/img',
-        description: 'اشعری از ملک الشعرای بهار',
+        description: 'اشعاری از ملک الشعرای بهار',
         playerPage: 'player/MorgheSahar.html',
         tracks: [
             { id: 1, title: 'قطعه اول' },
             { id: 2, title: 'قطعه دوم' }
         ]
     },
-    3: {
-        title: 'شب‌های بی‌خوابی',
-        artist: 'خواننده: علی کریمی',
-        cover: 'public/img',
-        description: 'قطعاتی برای شب‌هایی که خواب به چشم نمی‌آید.',
-        playerPage: 'player-3.html',
-        tracks: [
-            { id: 1, title: 'قطعه اول' },
-            { id: 2, title: 'قطعه دوم' },
-            { id: 3, title: 'قطعه سوم' }
-        ]
-    },
-    4: {
-        title: 'طبیعت و صدا',
-        artist: 'خواننده: نرگس محمدی',
-        cover: 'public/img',
-        description: 'ترکیبی از صداهای طبیعت و ملودی‌های آرام.',
-        playerPage: 'player-4.html',
-        tracks: [
-            { id: 1, title: 'قطعه اول' },
-            { id: 2, title: 'قطعه دوم' },
-            { id: 3, title: 'قطعه سوم' }
-        ]
-    },
-    5: {
-        title: 'ضربان قلب',
-        artist: 'خواننده: حسین نوروزی',
-        cover: 'public/img',
-        description: 'قطعاتی پرانرژی با ریتمی که ضربان قلب را بالا می‌برد.',
-        playerPage: 'player-5.html',
-        tracks: [
-            { id: 1, title: 'قطعه اول' },
-            { id: 2, title: 'قطعه دوم' },
-            { id: 3, title: 'قطعه سوم' }
-        ]
-    },
-    6: {
-        title: 'سفر به یادها',
-        artist: 'خواننده: زهرا موسوی',
-        cover: 'public/img',
-        description: 'سفری صوتی در دل خاطرات، همراه با کلامی نوستالژیک.',
-        playerPage: 'player-6.html',
-        tracks: [
-            { id: 1, title: 'قطعه اول' },
-            { id: 2, title: 'قطعه دوم' },
-            { id: 3, title: 'قطعه سوم' }
-        ]
-    }
 };
 
 // ===== ساخت صفحه‌ی آلبوم بر اساس شناسه‌ی موجود در آدرس (album.html?id=N) =====
