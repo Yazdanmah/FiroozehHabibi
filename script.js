@@ -214,11 +214,11 @@ const ALBUMS = {
         ]
     },
     2: {
-        title: 'عنوان',
-        artist: 'منبع',
+        title: 'مرغ سحر',
+        artist: 'محمدرضا شجریان',
         cover: 'public/img',
-        description: 'توضیح',
-        playerPage: 'player/player-2.html',
+        description: 'اشعری از ملک الشعرای بهار',
+        playerPage: 'player/MorgheSahar.html',
         tracks: [
             { id: 1, title: 'قطعه اول' },
             { id: 2, title: 'قطعه دوم' }
